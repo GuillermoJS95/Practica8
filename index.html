@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inicio Práctica 8</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 10px;
+      background-color: #292929;
+      color: white;
+      text-align: center;
+      font-family: Arial, sans-serif;
+    }
+
+    .grid-container {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      min-height: 75vh;
+    }
+
+    .grid-item {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: white;
+      font-size: 24px;
+      padding: 12px;
+      text-decoration: none;
+    }
+
+    .grid-item:hover {
+      text-decoration: underline;
+    }
+
+    .red { background-color: #a32121; }
+    .blue { background-color: #225892; }
+    .green { background-color: #196643; }
+    .violet { background-color: #78287a; }
+
+    @media (max-width: 540px) {
+      .grid-container {
+        grid-template-columns: 1fr;
+      }
+
+      h1, .grid-item {
+        font-size: 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <h1>Práctica 8 - Guillermo Jorge Segura</h1>
+  <div class="grid-container">
+    <a href="gestion-js/index.html" class="grid-item red">Gestión elementos JS</a>
+    <a href="gestion-jquery/index.html" class="grid-item blue">Gestión elementos jQuery</a>
+    <a href="benchmark-js/index.html" class="grid-item green">Human Benchmark JS</a>
+    <a href="benchmark-jquery/index.html" class="grid-item violet">Human Benchmark jQuery</a>
+  </div>
+</body>
+</html>

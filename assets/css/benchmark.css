@@ -1,0 +1,68 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 16px;
+  background-color: #202636;
+  color: white;
+}
+
+nav a {
+  color: white;
+}
+
+/* El botón ocupa todo el espacio que queda debajo del menú. */
+#zona {
+  flex: 1;
+  border: none;
+  padding: 20px;
+  color: white;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+#titulo {
+  display: block;
+  font-weight: bold;
+  font-size: 56px;
+  margin-bottom: 18px;
+}
+
+#aviso {
+  display: block;
+  margin-top: 30px;
+  font-weight: bold;
+}
+
+.inicial, .resultado {
+  background-color: #2464a2;
+}
+
+.espera {
+  background-color: #384354;
+}
+
+.rojo {
+  background-color: #c62828;
+}
+
+.pronto {
+  background-color: #a64b0b;
+}
+
+@media (max-width: 600px) {
+  #titulo {
+    font-size: 34px;
+  }
+
+  #zona {
+    font-size: 18px;
+  }
+}

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Frutería · jQuery</title>
+  <link rel="stylesheet" href="../assets/css/gestion.css">
+</head>
+<body>
+  <nav>
+    <a href="../index.html">← Volver al inicio</a>
+    <span>jQuery</span>
+  </nav>
+
+  <header>
+    <h1>Frutería</h1>
+    <p>Fruta de colores, recién cogida</p>
+  </header>
+
+  <main>
+    <form>
+      <label for="color">Color de fondo</label>
+      <input type="color" id="color" value="#4caf50">
+      <button type="button" id="btn-color">Cambiar color</button>
+      <button type="button" id="btn-anadir">Añadir fruta</button>
+      <button type="button" id="btn-reset">Resetear</button>
+    </form>
+
+    <h2>Frutas en el puesto (<span id="contador"></span>)</h2>
+    <section id="elementos"></section>
+  </main>
+
+  <footer>
+    Fotos recortadas y redimensionadas de <a href="https://pngimg.com">pngimg.com</a>
+    (<a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a>)
+  </footer>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="../assets/js/frutas.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
